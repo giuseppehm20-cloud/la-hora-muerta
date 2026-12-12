@@ -40,6 +40,9 @@ Se publica vía Metricool como **BORRADOR**: Giuseppe lo revisa y lo programa é
     - `tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true,"title":"<gancho corto>"}`
     - `youtubeData`: `{"title":"<gancho> | <título>","type":"short","privacy":"public","madeForKids":false,"isAiGeneratedContent":true,"category":"FILM_ANIMATION","tags":[...]}`
     - `text`: 3 líneas (gancho, contexto, pregunta 👇) + 6-8 hashtags (#terror #leyendas #historiasdeterror #peru #lahoramuerta …)
+    - Portada: añade `videoCoverMilliseconds` con el momento del título grande del episodio (la toma con texto en NOCAP o la
+      frase más impactante). Si Metricool responde `VIDEO_THUMBNAIL_NOT_APPLICABLE` (canal de YouTube sin verificar), repite
+      la llamada sin ese campo, una sola vez. YouTube: @relatos.lahoramuerta.
 11. **Registro:** agrega el episodio a `historias.json` (estado "borrador") y quítalo de ideas; commit y push.
 12. **Aviso:** resume a Giuseppe en 3-4 líneas: títulos, fechas de los borradores, créditos que quedan, enlace al planificador.
 13. **Alertas de plan** (añádelas al aviso solo cuando apliquen):
