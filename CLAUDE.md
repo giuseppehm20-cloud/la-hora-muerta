@@ -42,3 +42,11 @@ Se publica vía Metricool como **BORRADOR**: Giuseppe lo revisa y lo programa é
     - `text`: 3 líneas (gancho, contexto, pregunta 👇) + 6-8 hashtags (#terror #leyendas #historiasdeterror #peru #lahoramuerta …)
 11. **Registro:** agrega el episodio a `historias.json` (estado "borrador") y quítalo de ideas; commit y push.
 12. **Aviso:** resume a Giuseppe en 3-4 líneas: títulos, fechas de los borradores, créditos que quedan, enlace al planificador.
+13. **Alertas de plan** (añádelas al aviso solo cuando apliquen):
+    - **ElevenLabs:** si tras generar quedan menos de ~1.800 créditos (no alcanza para los 2 episodios del domingo siguiente) y la
+      renovación es en más de 7 días, recomiéndale el plan **Starter** (30 mil créditos, $6/mes; a veces el primer mes cuesta $1;
+      https://elevenlabs.io/app/subscription). Si la renovación está cerca, dile solo que esa semana sale un episodio.
+    - **Metricool:** el plan gratis permite 20 publicaciones por mes natural. Cuenta en `historias.json` los episodios con fecha de
+      este mes; si con los nuevos borradores se pasa de 18, avísale que el resto del mes no saldrá todo y que el **Starter**
+      (publicaciones ilimitadas, unos $20-25/mes) lo resuelve. Recomiéndalo solo si las métricas del canal van creciendo.
+    - Nunca pagues ni cambies planes tú: solo avisa.
