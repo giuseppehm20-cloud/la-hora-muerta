@@ -1,0 +1,44 @@
+# La Hora Muerta: cómo producir episodios
+
+Canal de terror narrado y animado de Giuseppe (@relatoslahoramuerta en Instagram, TikTok y YouTube).
+Cada episodio es un video vertical 1080×1920 de 55-75 s: narración de "Lázaro" (ElevenLabs), escenas animadas con
+Python (siluetas, niebla, brillos, partículas), subtítulos tipo karaoke y ambientación sonora sintetizada.
+Se publica vía Metricool como **BORRADOR**: Giuseppe lo revisa y lo programa él. Nunca publiques directo.
+
+## Estructura
+- `motor/engine.py`: motor de render común (helpers, subtítulos, encabezado). `python3 motor/engine.py <ep> stills|video [i...]`
+- `motor/split_voice.py`: corta `voz.mp3` en una pista por frase (`pv00.wav`…) y escribe `vmeta.json`.
+- `motor/build.sh <ep> <nombre>`: render + audio + video final en `videos/<nombre>.mp4` (~30 MB).
+- `episodios/<ep>/`: `lines.json` (frases + toma), `shots.py` (una función por toma), `meta.json` (encabezado, pausas), `audio.py` (ambiente).
+  Usa `ep02-casa-matusita` como plantilla: es el más limpio.
+- `historias.json`: publicadas e ideas pendientes. No repitas historias.
+- `videos/`: los mp4 finales. Metricool los toma de
+  `https://raw.githubusercontent.com/giuseppehm20-cloud/la-hora-muerta/main/videos/<nombre>.mp4`
+
+## Proceso de cada episodio
+1. **Historia:** toma la siguiente idea de `historias.json` (alterna series) o crea una mejor. Reglas:
+   - Leyendas o relatos; sobre lugares reales usa "dicen", "cuentan" (no lo presentes como hecho). Nada sobre personas privadas reales.
+   - Sin gore ni sangre explícita (YouTube no monetiza contenido "perturbador"): miedo por tensión, sonido y lo que no se ve.
+2. **Guion** (`lines.json`): 14-18 frases, 650-900 caracteres en total. Frase 1 = gancho fuerte. Última = pregunta para comentarios.
+   Cada frase lleva `"shot"` con un nombre de toma. Puede llevar `"speed"` (no se usa con ElevenLabs).
+3. **Créditos:** `account_get_usage` de ElevenLabs. Si lo que queda no alcanza para el guion (+500 de margen), NO generes: avisa a Giuseppe y para.
+4. **Voz:** `creative_generate_speech` con `voice_id=3amlBWhQrrewyPfd6zPh` (Lázaro), `model_id=eleven_v4`, `generations_count=1`.
+   Texto = frases unidas por saltos de línea; puedes usar etiquetas como `[low, slow, ominous]`, `[whispering]`, `[tense]`, `[quietly]`, `[normal tone]`.
+   Luego `creative_get_generations` → descarga `preview_url` con `curl -o episodios/<ep>/voz.mp3`.
+5. **Cortar voz:** `python3 motor/split_voice.py episodios/<ep>`. Revisa que cada tramo calce con su frase.
+6. **Escenas:** escribe `shots.py` con una función `sh_<toma>(t, d_)` por toma que devuelva la imagen float (H×W×3), y al final
+   `SHOTS`, `NOCAP` (tomas sin subtítulo, p. ej. títulos grandes) y `CAPY` (altura del subtítulo por toma; por defecto 640).
+   Escribe `meta.json` (`header`: "LA  HORA  MUERTA   ·   <SERIE>", `pads`: pausa tras cada frase, 0.15-1.9 s; más larga tras golpes).
+   Escribe `audio.py` copiando el de ep02 y ajustando efectos a las tomas (ST[i] = inicio de la frase i).
+7. **Revisión:** `python3 motor/engine.py episodios/<ep> stills` y MIRA `sheet.jpg`: texto que tape la acción, siluetas invisibles,
+   subtítulos cortados. Corrige antes del render.
+8. **Render:** `bash motor/build.sh episodios/<ep> <ep>` (5-8 min). Revisa 4-6 fotogramas del video final.
+9. **Subir:** `git add -A && git commit -m "<ep>" && git -c push.negotiate=true push`. Comprueba con `curl -sI` que la URL raw responde 200.
+10. **Metricool:** `createScheduledPost` en blogId `8756969`, `draft: true`, fecha a las 20:00 America/Lima del día que toca, con:
+    - `media`: [URL raw], `providers`: instagram, tiktok, youtube
+    - `instagramData`: `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
+    - `tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true,"title":"<gancho corto>"}`
+    - `youtubeData`: `{"title":"<gancho> | <título>","type":"short","privacy":"public","madeForKids":false,"isAiGeneratedContent":true,"category":"FILM_ANIMATION","tags":[...]}`
+    - `text`: 3 líneas (gancho, contexto, pregunta 👇) + 6-8 hashtags (#terror #leyendas #historiasdeterror #peru #lahoramuerta …)
+11. **Registro:** agrega el episodio a `historias.json` (estado "borrador") y quítalo de ideas; commit y push.
+12. **Aviso:** resume a Giuseppe en 3-4 líneas: títulos, fechas de los borradores, créditos que quedan, enlace al planificador.

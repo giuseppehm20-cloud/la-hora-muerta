@@ -1,0 +1,20 @@
+{
+  "publicadas": [
+    {"ep": "ep01-los-gentiles", "titulo": "Los gentiles", "serie": "Leyendas del Norte", "lugar": "Sierra de La Libertad", "fecha": "2026-12-11", "estado": "publicado"},
+    {"ep": "ep02-casa-matusita", "titulo": "La Casa Matusita", "serie": "Leyendas Urbanas", "lugar": "Lima", "fecha": "2026-12-15", "estado": "borrador"}
+  ],
+  "ideas": [
+    {"titulo": "El Muqui", "serie": "Leyendas del Norte", "nota": "Duende de las minas de la sierra; pide ofrendas a los mineros. Ambientar en socavón con lámparas de casco."},
+    {"titulo": "El Tunche", "serie": "Leyendas de la Selva", "nota": "Silbido en la selva de noche; si respondes, viene por ti. Ideal para sonido: silbidos."},
+    {"titulo": "El Chullachaqui", "serie": "Leyendas de la Selva", "nota": "Ser con un pie deforme que toma la forma de un conocido para perderte en el monte."},
+    {"titulo": "La dama de blanco de la Panamericana", "serie": "Leyendas Urbanas", "nota": "Mujer que pide que la lleven en la carretera de noche y desaparece del asiento."},
+    {"titulo": "El Pishtaco", "serie": "Leyendas del Norte", "nota": "Forastero que ataca a viajeros en caminos de la sierra. Sin sangre explícita: tensión y sombras."},
+    {"titulo": "La viuda del cerro", "serie": "Relatos", "nota": "Relato de arrieros: mujer de negro que llama desde lo alto del cerro; quien la sigue no vuelve."},
+    {"titulo": "El cementerio de noche", "serie": "Relatos", "nota": "Vigilante de cementerio que escucha que tocan desde dentro de un nicho. Lugar genérico, sin nombre real."},
+    {"titulo": "La niña de la curva", "serie": "Leyendas Urbanas", "nota": "Niña que aparece en una curva peligrosa y advierte a los conductores."},
+    {"titulo": "El tren de medianoche", "serie": "Relatos", "nota": "Vía abandonada donde los vecinos escuchan pasar un tren que ya no existe."},
+    {"titulo": "La casa de la esquina", "serie": "Relatos", "nota": "Mudanza a una casa barata; cada noche a las 3:00 golpean la puerta (gancho con 'la hora muerta')."},
+    {"titulo": "El Ekeko que sonríe", "serie": "Relatos", "nota": "Muñeco de la suerte heredado que amanece cada día en otro lugar de la casa."},
+    {"titulo": "La sirena de la laguna", "serie": "Leyendas del Norte", "nota": "Canto en una laguna de la sierra que atrae a los pastores al agua."}
+  ]
+}

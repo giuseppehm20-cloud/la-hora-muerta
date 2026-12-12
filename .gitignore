@@ -1,0 +1,6 @@
+episodios/*/scenes/
+episodios/*/video.mp4
+episodios/*/mix.wav
+episodios/*/list.txt
+episodios/*/sheet.jpg
+__pycache__/

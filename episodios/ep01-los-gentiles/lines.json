@@ -1,0 +1,20 @@
+[
+{"say":"Si de noche escuchas música en un cerro vacío...","shot":"hook"},
+{"say":"no subas.","shot":"nosubas","speed":0.8},
+{"say":"En la sierra de La Libertad, los abuelos todavía hablan de ellos.","shot":"abuelo"},
+{"say":"Los gentiles.","shot":"title","speed":0.8},
+{"say":"Un pueblo antiguo, que vivía en la oscuridad, antes de que naciera el sol.","shot":"village"},
+{"say":"Cuando salió el primer sol, corrieron a esconderse en cuevas y ruinas.","shot":"sunrise"},
+{"say":"Y ahí siguen.","shot":"cave","speed":0.8},
+{"say":"Dicen que en las noches sin luna, salen a bailar.","shot":"ruinsfire"},
+{"say":"Una noche, un arriero volvía solo por el camino del cerro.","shot":"arriero"},
+{"say":"De pronto, escuchó quenas y tambores.","shot":"listen"},
+{"say":"Cerca de unas ruinas vio fogatas, y gente bailando en ronda.","shot":"dancefar"},
+{"say":"Se acercó... y entonces lo notó.","shot":"dancenear"},
+{"say":"Ninguno tenía rostro.","shot":"faces","speed":0.82},
+{"say":"Uno de ellos se volteó hacia él...","shot":"turn"},
+{"say":"y la música se detuvo.","shot":"stop","speed":0.85},
+{"say":"Al amanecer, solo encontró huesos.","shot":"bones"},
+{"say":"Y sus propias huellas, dando vueltas en círculo, toda la noche.","shot":"steps"},
+{"say":"¿Conoces otra leyenda del norte? Cuéntala en los comentarios.","shot":"cta"}
+]

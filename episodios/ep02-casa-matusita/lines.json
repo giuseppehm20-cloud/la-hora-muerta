@@ -1,0 +1,18 @@
+[
+{"say":"En el centro de Lima hay una casa donde nadie quiere vivir.","shot":"city"},
+{"say":"La gente la llama... la Casa Matusita.","shot":"title"},
+{"say":"Dicen que hace muchos años, ahí vivía una familia adinerada.","shot":"family"},
+{"say":"Una noche, durante una cena, algo pasó en el segundo piso.","shot":"dinner"},
+{"say":"Cuentan que los invitados enloquecieron... y nadie salió igual.","shot":"madness"},
+{"say":"Desde entonces, el segundo piso quedó cerrado.","shot":"boarded"},
+{"say":"Años después, un presentador de televisión apostó a que pasaría una noche ahí.","shot":"tv"},
+{"say":"Entró solo... con una cámara.","shot":"enter"},
+{"say":"Dicen que al amanecer salió corriendo...","shot":"run"},
+{"say":"pálido, sin poder hablar.","shot":"pale"},
+{"say":"Nunca contó lo que vio.","shot":"tvoff"},
+{"say":"Hoy, en el primer piso funcionan negocios...","shot":"today"},
+{"say":"pero arriba, las ventanas siguen cerradas.","shot":"upstairs"},
+{"say":"Y algunos vecinos juran que, de noche...","shot":"neighbor"},
+{"say":"alguien se asoma.","shot":"peek"},
+{"say":"¿Tú entrarías? Te leo en los comentarios.","shot":"cta"}
+]
