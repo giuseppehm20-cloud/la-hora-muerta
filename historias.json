@@ -1,11 +1,11 @@
 {
   "publicadas": [
     {"ep": "ep01-los-gentiles", "titulo": "Los gentiles", "serie": "Leyendas del Norte", "lugar": "Sierra de La Libertad", "fecha": "2026-12-11", "estado": "publicado"},
-    {"ep": "ep02-casa-matusita", "titulo": "La Casa Matusita", "serie": "Leyendas Urbanas", "lugar": "Lima", "fecha": "2026-12-15", "estado": "borrador"}
+    {"ep": "ep02-casa-matusita", "titulo": "La Casa Matusita", "serie": "Leyendas Urbanas", "lugar": "Lima", "fecha": "2026-12-15", "estado": "borrador"},
+    {"ep": "ep03-el-muqui", "titulo": "El Muqui", "serie": "Leyendas del Norte", "lugar": "Minas de la sierra", "fecha": "2026-12-18", "estado": "borrador"},
+    {"ep": "ep04-el-tunche", "titulo": "El Tunche", "serie": "Leyendas de la Selva", "lugar": "Amazonía", "fecha": "2026-12-20", "estado": "borrador"}
   ],
   "ideas": [
-    {"titulo": "El Muqui", "serie": "Leyendas del Norte", "nota": "Duende de las minas de la sierra; pide ofrendas a los mineros. Ambientar en socavón con lámparas de casco."},
-    {"titulo": "El Tunche", "serie": "Leyendas de la Selva", "nota": "Silbido en la selva de noche; si respondes, viene por ti. Ideal para sonido: silbidos."},
     {"titulo": "El Chullachaqui", "serie": "Leyendas de la Selva", "nota": "Ser con un pie deforme que toma la forma de un conocido para perderte en el monte."},
     {"titulo": "La dama de blanco de la Panamericana", "serie": "Leyendas Urbanas", "nota": "Mujer que pide que la lleven en la carretera de noche y desaparece del asiento."},
     {"titulo": "El Pishtaco", "serie": "Leyendas del Norte", "nota": "Forastero que ataca a viajeros en caminos de la sierra. Sin sangre explícita: tensión y sombras."},
