@@ -1,0 +1,17 @@
+[
+{"say": "Si de noche, en la selva, escuchas un silbido... no respondas.", "shot": "hook"},
+{"say": "Es el Tunche.", "shot": "title"},
+{"say": "En la Amazonía cuentan que es un alma en pena que vaga por el monte.", "shot": "jungle"},
+{"say": "Su silbido es largo, triste, y suena cerca de las casas.", "shot": "village"},
+{"say": "Una noche, un pescador volvía tarde por el río, en su canoa.", "shot": "canoe"},
+{"say": "Entonces lo escuchó.", "shot": "listen"},
+{"say": "Un silbido, entre los árboles.", "shot": "trees"},
+{"say": "Por burla, él silbó de vuelta.", "shot": "whistle"},
+{"say": "El silbido se calló.", "shot": "quiet"},
+{"say": "Y algo empezó a moverse entre las ramas, muy cerca.", "shot": "branches"},
+{"say": "Remó con todas sus fuerzas hasta llegar al pueblo.", "shot": "row"},
+{"say": "Y el silbido lo siguió por la orilla.", "shot": "shore"},
+{"say": "Esa noche, alguien silbó justo afuera de su ventana.", "shot": "window"},
+{"say": "Dicen que el Tunche nunca olvida a quien le responde.", "shot": "eyes"},
+{"say": "¿Tú responderías al silbido? Cuéntame en los comentarios.", "shot": "cta"}
+]
