@@ -1,0 +1,3 @@
+{"titulo": "El Muqui", "serie": "Leyendas del Norte", "header": "LA  HORA  MUERTA   ·   LEYENDAS DEL NORTE",
+ "pads": [0.5, 1.2, 0.35, 0.5, 0.4, 0.9, 0.35, 0.4, 0.3, 0.3, 0.6, 1.5, 0.35, 0.6, 0.6, 1.8],
+ "no_fade_in": ["toc", "silence"], "no_fade_out": ["hammer", "toc"]}

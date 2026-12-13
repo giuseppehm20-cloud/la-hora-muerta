@@ -2,7 +2,7 @@
 # Uso: bash motor/build.sh episodios/<ep> <nombre-salida-sin-extension>
 # Renderiza las escenas, mezcla el audio y deja videos/<nombre>.mp4 (<= ~40 MB para GitHub y Metricool)
 set -euo pipefail
-EP="$1"; NAME="$2"; ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+EP="$(cd "$1" && pwd)"; NAME="$2"; ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 python3 "$ROOT/motor/engine.py" "$EP" video
 python3 "$EP/audio.py" "$EP"
 ls "$EP"/scenes/??.mp4 | sort | sed "s#^#file '#; s#\$#'#" > "$EP/list.txt"

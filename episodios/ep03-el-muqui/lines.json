@@ -1,0 +1,18 @@
+[
+{"say":"Si trabajas en una mina y escuchas pasos donde no hay nadie... no voltees.","shot":"hook"},
+{"say":"Es el Muqui.","shot":"title"},
+{"say":"Cuentan los mineros de la sierra que vive en lo más hondo de los socavones.","shot":"tunnel"},
+{"say":"Es pequeño, lleva casco, y sus ojos brillan en la oscuridad.","shot":"reveal"},
+{"say":"Dicen que si le dejas coca y aguardiente, te muestra dónde está la veta.","shot":"offering"},
+{"say":"Pero si lo olvidas... se cobra.","shot":"forget"},
+{"say":"Un minero joven se burló de él, y no le dejó nada.","shot":"mock"},
+{"say":"Esa noche bajó solo al socavón.","shot":"descend"},
+{"say":"Su lámpara empezó a fallar.","shot":"lamp"},
+{"say":"Escuchó un martilleo, cada vez más cerca.","shot":"hammer"},
+{"say":"Toc... toc... toc.","shot":"toc"},
+{"say":"Y luego, silencio.","shot":"silence"},
+{"say":"Al día siguiente solo encontraron su lámpara, apagada...","shot":"found"},
+{"say":"y unas huellas pequeñas que salían de la mina.","shot":"prints"},
+{"say":"Desde entonces, nadie entra sin dejar su ofrenda.","shot":"altar"},
+{"say":"¿Tú le dejarías algo al Muqui? Te leo en los comentarios.","shot":"cta"}
+]
