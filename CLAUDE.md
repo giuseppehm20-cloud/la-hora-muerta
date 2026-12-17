@@ -18,9 +18,18 @@ Se publica vía Metricool como **BORRADOR**: Giuseppe lo revisa y lo programa é
 ## Proceso de cada episodio
 1. **Historia:** toma la siguiente idea de `historias.json` (en orden) o crea una mejor. Si la idea ya tiene carpeta en
    `episodios/` con `lines.json`, usa ese guion (revísalo, puedes pulirlo). Reglas:
-   - Desde dic 2026 el canal hace **relatos de suspenso con giro**, no leyendas contadas como ficha. Ambientados en Perú
-     (combis, cementerios, casas de Lima, sierra, selva), con personajes inventados. Las leyendas sirven de base, pero
-     siempre con trama, pistas y giro. Sobre lugares reales usa "dicen", "cuentan". Nada sobre personas privadas reales.
+   - Desde dic 2026 el canal hace **relatos de suspenso con giro**, no leyendas contadas como ficha, con personajes
+     inventados. Las leyendas latinoamericanas (andinas, amazónicas, urbanas) sirven de base, pero siempre con trama,
+     pistas y giro. Sobre lugares reales usa "dicen", "cuentan". Nada sobre personas privadas reales.
+   - **Público internacional (toda Latinoamérica y España):** español neutro, que se entienda en cualquier país.
+     - Nada de jerga ni palabras solo peruanas: "bus" o "autobús" (no "combi"), "pasaje" (no "cobrador"), "plata" → "dinero",
+       "chamba" → "trabajo", "jato" → "casa". Si dudas de que un mexicano o un argentino lo entienda, cámbialo.
+     - Lugares genéricos: "una ciudad", "la capital", "un pueblo en las montañas", "la selva", "un río". Nada de nombres de
+       distritos, calles, ríos ni monedas locales (no Breña, Rímac, Huancayo, inti, sol). Los relatos pasan en un
+       "cualquier lugar de Latinoamérica" que el espectador pueda sentir como suyo.
+     - Las criaturas de leyenda pueden conservar su nombre (Tunche, Chullachaqui, Muqui), pero se presentan en media frase
+       para quien no las conoce ("en la selva le dicen el Tunche").
+     - La esencia (sierra, selva, buses de noche, casas viejas, cementerios) se mantiene en las animaciones y los sonidos.
    - Sin gore ni sangre explícita (YouTube no monetiza contenido "perturbador"): miedo por tensión, sonido y lo que no se ve.
    - **La fórmula (lo que pidió Giuseppe: que atrape, que dé miedo saber qué pasará y que al final "todo se conecta"):**
      a. **Gancho en plena acción** con una contradicción: algo que no debería pasar ("A las 3:07 sonó el intercomunicador
@@ -70,7 +79,9 @@ Se publica vía Metricool como **BORRADOR**: Giuseppe lo revisa y lo programa é
     - `instagramData`: `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
     - `tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true,"title":"<gancho corto>"}`
     - `youtubeData`: `{"title":"<gancho> | <título>","type":"short","privacy":"public","madeForKids":false,"isAiGeneratedContent":true,"category":"FILM_ANIMATION","tags":[...]}`
-    - `text`: 3 líneas (gancho, contexto, pregunta 👇) + 6-8 hashtags (#terror #leyendas #historiasdeterror #peru #lahoramuerta …)
+    - `text`: 3 líneas (gancho, contexto, pregunta 👇) + 6-8 hashtags generales, no de un país
+      (#terror #historiasdeterror #relatosdeterror #suspenso #miedo #creepypasta #lahoramuerta …; solo agrega #leyendas o el
+      nombre de la criatura si el episodio la tiene)
     - Portada: añade `videoCoverMilliseconds` con el momento del título grande del episodio (la toma con texto en NOCAP o la
       frase más impactante). Si Metricool responde `VIDEO_THUMBNAIL_NOT_APPLICABLE` (canal de YouTube sin verificar), repite
       la llamada sin ese campo, una sola vez. YouTube: @relatos.lahoramuerta.
