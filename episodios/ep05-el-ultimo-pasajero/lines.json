@@ -1,0 +1,19 @@
+[
+{"say":"La última combi de la ruta 73 sale a la 1:40 de la madrugada... y nunca llega a su destino.","shot":"hook"},
+{"say":"Esa noche, Julio manejaba como siempre.","shot":"driver"},
+{"say":"En el paradero del cementerio subió una señora vestida de blanco.","shot":"board"},
+{"say":"Le pagó con una moneda vieja. Un inti, de los que ya no existen.","shot":"coin"},
+{"say":"Se sentó justo detrás de él. Y no dejó de mirarlo.","shot":"stare"},
+{"say":"Atrás, los demás pasajeros no hablaban. Ninguno.","shot":"passengers"},
+{"say":"Y el cobrador... no les cobraba.","shot":"cobrador"},
+{"say":"En la radio, una voz repetía la misma noticia:","shot":"radio"},
+{"say":"combi de la ruta 73 cae al río Rímac. No hay sobrevivientes.","shot":"news"},
+{"say":"Julio apagó la radio. La voz siguió sonando.","shot":"radiooff"},
+{"say":"Miró por el espejo. La señora estaba llorando.","shot":"mirror"},
+{"say":"Y entonces lo vio: en el espejo, su asiento estaba vacío.","shot":"empty"},
+{"say":"La moneda. El silencio. La noticia.","shot":"flash"},
+{"say":"La combi no iba a caer esa noche. Ya había caído... en 1991.","shot":"river"},
+{"say":"Cuentan que ella sube cada año, el mismo día, para acompañarlo una vuelta más.","shot":"widow"},
+{"say":"Esa noche, al bajar, le susurró: el próximo año ya no vengo sola.","shot":"whisper"},
+{"say":"Si una combi se detiene frente a ti sin que la llames... ¿subirías?","shot":"cta"}
+]

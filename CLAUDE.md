@@ -16,20 +16,51 @@ Se publica vía Metricool como **BORRADOR**: Giuseppe lo revisa y lo programa é
   `https://raw.githubusercontent.com/giuseppehm20-cloud/la-hora-muerta/main/videos/<nombre>.mp4`
 
 ## Proceso de cada episodio
-1. **Historia:** toma la siguiente idea de `historias.json` (alterna series) o crea una mejor. Reglas:
-   - Leyendas o relatos; sobre lugares reales usa "dicen", "cuentan" (no lo presentes como hecho). Nada sobre personas privadas reales.
+1. **Historia:** toma la siguiente idea de `historias.json` (en orden) o crea una mejor. Si la idea ya tiene carpeta en
+   `episodios/` con `lines.json`, usa ese guion (revísalo, puedes pulirlo). Reglas:
+   - Desde dic 2026 el canal hace **relatos de suspenso con giro**, no leyendas contadas como ficha. Ambientados en Perú
+     (combis, cementerios, casas de Lima, sierra, selva), con personajes inventados. Las leyendas sirven de base, pero
+     siempre con trama, pistas y giro. Sobre lugares reales usa "dicen", "cuentan". Nada sobre personas privadas reales.
    - Sin gore ni sangre explícita (YouTube no monetiza contenido "perturbador"): miedo por tensión, sonido y lo que no se ve.
-2. **Guion** (`lines.json`): 14-18 frases, 650-900 caracteres en total. Frase 1 = gancho fuerte. Última = pregunta para comentarios.
+   - **La fórmula (lo que pidió Giuseppe: que atrape, que dé miedo saber qué pasará y que al final "todo se conecta"):**
+     a. **Gancho en plena acción** con una contradicción: algo que no debería pasar ("A las 3:07 sonó el intercomunicador
+        del 7. Ese departamento está vacío desde 2009."). Nada de presentaciones.
+     b. **2-3 pistas sembradas** en la primera mitad, dichas de pasada (una moneda vieja, un número, un sonido, alguien que
+        no habla). El espectador las ve pero no sabe que importan. Cada pista se **muestra en la animación** (objeto visible
+        en la toma) y si puede, tiene su **sonido propio**.
+     c. **Escalada:** cada frase sube la tensión; frases cortas en el tramo final. Una pregunta implícita sin responder
+        ("¿quién toca?") que mantenga al espectador hasta el final.
+     d. **El giro** en el último 20 %: una revelación que cambia el sentido de las pistas. Justo después, una toma
+        **flashback** de 2-3 s que repasa las pistas en cortes rápidos (rojo/desaturado, sonido de rebobinado y el sonido
+        de cada pista) mientras Lázaro las nombra ("La moneda. El silencio. La noticia."). Ese es el momento "uy, todo se conecta".
+     e. **Final abierto:** después del giro, una última amenaza que deja incertidumbre (que va a volver a pasar, que le
+        toca a alguien más, que ahora viene por quien escucha). Nunca cierres del todo ni expliques el monstruo.
+     f. Última frase = pregunta para comentarios ligada al giro.
+   - **Universo conectado:** cada episodio esconde un detalle de otro anterior (la hora 3:07, la ruta 73, una moneda
+     de inti, el silbido del Tunche, el casco del Muqui). Un objeto en el fondo de una toma, no se nombra. Anota en
+     `historias.json` (`"guiño"`) qué escondiste para que el siguiente lo retome.
+   - **Historias en 2 partes** (cuando la idea lo marca con `"partes": 2`): la parte 1 termina en el peor momento
+     ("…y la puerta empezó a abrirse." + "Parte 2 el viernes"), la parte 2 empieza con un resumen de 1 frase. Martes = parte 1,
+     viernes = parte 2. En el texto de Metricool pon "Parte 1/2".
+2. **Guion** (`lines.json`): 15-19 frases, 700-950 caracteres en total. Frase 1 = gancho. Última = pregunta para comentarios.
    Cada frase lleva `"shot"` con un nombre de toma. Puede llevar `"speed"` (no se usa con ElevenLabs).
+   Antes de seguir, relee el guion como espectador: ¿la frase 1 obliga a quedarse? ¿las pistas están antes del giro?
+   ¿el giro cambia el sentido de algo ya dicho? ¿queda una duda al final? Si alguna respuesta es no, reescribe.
 3. **Créditos:** `account_get_usage` de ElevenLabs. Si lo que queda no alcanza para el guion (+500 de margen), NO generes: avisa a Giuseppe y para.
 4. **Voz:** `creative_generate_speech` con `voice_id=3amlBWhQrrewyPfd6zPh` (Lázaro), `model_id=eleven_v4`, `generations_count=1`.
    Texto = frases unidas por saltos de línea; puedes usar etiquetas como `[low, slow, ominous]`, `[whispering]`, `[tense]`, `[quietly]`, `[normal tone]`.
    Luego `creative_get_generations` → descarga `preview_url` con `curl -o episodios/<ep>/voz.mp3`.
-5. **Cortar voz:** `python3 motor/split_voice.py episodios/<ep>`. Revisa que cada tramo calce con su frase.
+5. **Cortar voz:** usa los tiempos por palabra que devuelve `creative_get_flow_run_status` (campo `words`): para cada frase,
+   inicio de su primera palabra y fin de la última (ignora las etiquetas entre corchetes), y corre
+   `python3 motor/cut_words.py episodios/<ep> '[[ini,fin],[ini,fin],...]'`. Es más exacto que `split_voice.py`
+   (que detecta silencios y puede desalinear frases; úsalo solo si no hay `words`). Revisa que cada tramo calce con su frase.
 6. **Escenas:** escribe `shots.py` con una función `sh_<toma>(t, d_)` por toma que devuelva la imagen float (H×W×3), y al final
    `SHOTS`, `NOCAP` (tomas sin subtítulo, p. ej. títulos grandes) y `CAPY` (altura del subtítulo por toma; por defecto 640).
    Escribe `meta.json` (`header`: "LA  HORA  MUERTA   ·   <SERIE>", `pads`: pausa tras cada frase, 0.15-1.9 s; más larga tras golpes).
    Escribe `audio.py` copiando el de ep02 y ajustando efectos a las tomas (ST[i] = inicio de la frase i).
+   Para la toma flashback, una función que llame a las `sh_` de las tomas con pistas y alterne cada ~0.25 s, con tinte
+   rojo o desaturado y un destello en cada corte. En el audio: rebobinado (barrido descendente rápido) + el sonido de cada pista.
+   Silencio casi total justo antes del giro: el silencio asusta más que el ruido.
 7. **Revisión:** `python3 motor/engine.py episodios/<ep> stills` y MIRA `sheet.jpg`: texto que tape la acción, siluetas invisibles,
    subtítulos cortados. Corrige antes del render.
 8. **Render:** `bash motor/build.sh episodios/<ep> <ep>` (5-8 min). Revisa 4-6 fotogramas del video final.
